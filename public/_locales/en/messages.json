@@ -1,0 +1,903 @@
+{
+  "extName": {
+    "message": "Bibo — Bookmark Organizer"
+  },
+  "extDescription": {
+    "message": "Save, deduplicate, and organize your browser bookmarks with an external AI model."
+  },
+  "actionTitle": {
+    "message": "Bibo — Save page"
+  },
+  "optionsTitle": {
+    "message": "Bibo — Settings & Organize"
+  },
+  "rootFolderLabel": {
+    "message": "Bookmarks bar"
+  },
+  "bookmarksBarFallback": {
+    "message": "Bookmarks bar"
+  },
+  "untitled": {
+    "message": "Untitled"
+  },
+  "untitledFolder": {
+    "message": "Untitled folder"
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "retry": {
+    "message": "Retry"
+  },
+  "popupSavedBadge": {
+    "message": "Saved"
+  },
+  "popupOpenSettings": {
+    "message": "Settings & organize"
+  },
+  "popupUnsupportedTitle": {
+    "message": "Page cannot be bookmarked"
+  },
+  "popupUnsupportedSubtitle": {
+    "message": "Only http and https pages can be saved. You can open Smart Organize in a tab from here."
+  },
+  "popupBatchOrganize": {
+    "message": "Organize bookmarks"
+  },
+  "popupReadFailedTitle": {
+    "message": "Could not read bookmarks"
+  },
+  "popupReadFailedSubtitle": {
+    "message": "Check that bookmark permission is granted."
+  },
+  "popupNoRootTitle": {
+    "message": "Bookmarks folder not found"
+  },
+  "popupNoRootSubtitle": {
+    "message": "Check your browser bookmarks bar."
+  },
+  "popupTrimHashLabel": {
+    "message": "Remove anchor $P1$ (open from top)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupUpdatedTitle": {
+    "message": "Bookmark updated"
+  },
+  "popupAddedTitle": {
+    "message": "Bookmark saved"
+  },
+  "popupFolderSubtitle": {
+    "message": "Folder: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupSaveFailedTitle": {
+    "message": "Could not save bookmark"
+  },
+  "popupSaveFailedSubtitle": {
+    "message": "Check bookmark permission and try again."
+  },
+  "popupRemovedTitle": {
+    "message": "Bookmark removed"
+  },
+  "popupRemoveFailedTitle": {
+    "message": "Could not remove bookmark"
+  },
+  "popupRemoveFailedSubtitle": {
+    "message": "This bookmark may already have been deleted."
+  },
+  "popupBookmarkNameLabel": {
+    "message": "Bookmark title"
+  },
+  "popupBookmarkNamePlaceholder": {
+    "message": "Enter bookmark title"
+  },
+  "popupFolderSectionLabel": {
+    "message": "Folder"
+  },
+  "popupMoreFolders": {
+    "message": "Other folders"
+  },
+  "popupSelectOtherFolder": {
+    "message": "Choose another folder"
+  },
+  "popupRemoveButton": {
+    "message": "Remove"
+  },
+  "popupUpdateButton": {
+    "message": "Update"
+  },
+  "popupSaveButton": {
+    "message": "Save"
+  },
+  "popupAiLoading": {
+    "message": "Suggesting…"
+  },
+  "popupAiSwitchLabel": {
+    "message": "Switch title source"
+  },
+  "popupAiRecommended": {
+    "message": "Suggested"
+  },
+  "popupAiOriginal": {
+    "message": "Original"
+  },
+  "popupAiDone": {
+    "message": "Suggested"
+  },
+  "popupAiUnavailable": {
+    "message": "Suggestion unavailable"
+  },
+  "popupAiOptimize": {
+    "message": "Suggest title"
+  },
+  "popupAiRequestFailed": {
+    "message": "Suggestion request failed"
+  },
+  "popupConfigureAi": {
+    "message": "Set up AI"
+  },
+  "navAriaLabel": {
+    "message": "Settings and organize navigation"
+  },
+  "navSettings": {
+    "message": "Settings"
+  },
+  "navOrganize": {
+    "message": "Organize"
+  },
+  "navCache": {
+    "message": "Page cache"
+  },
+  "navSnapshots": {
+    "message": "Snapshots"
+  },
+  "settingsResetConfirmText": {
+    "message": "Clear API key and reset all settings?"
+  },
+  "settingsResetConfirmBtn": {
+    "message": "Confirm reset"
+  },
+  "settingsResetBtn": {
+    "message": "Reset settings"
+  },
+  "settingsResetDone": {
+    "message": "Settings reset to defaults"
+  },
+  "settingsAutoSaved": {
+    "message": "Changes save automatically"
+  },
+  "snapshotRestoredToast": {
+    "message": "Snapshot restored"
+  },
+  "settingsModelSection": {
+    "message": "Model service"
+  },
+  "settingsModelEnabled": {
+    "message": "Configured"
+  },
+  "settingsModelNotConfigured": {
+    "message": "Not configured"
+  },
+  "settingsApiKeyLabel": {
+    "message": "API Key"
+  },
+  "settingsApiKeyHint": {
+    "message": "Stored locally; clear to disable"
+  },
+  "settingsApiKeyPlaceholder": {
+    "message": "DeepSeek API key (sk-...)"
+  },
+  "settingsHideApiKey": {
+    "message": "Hide API key"
+  },
+  "settingsShowApiKey": {
+    "message": "Show API key"
+  },
+  "settingsTestConnection": {
+    "message": "Test connection"
+  },
+  "settingsApiKeySaved": {
+    "message": "API key saved"
+  },
+  "settingsApiKeyCleared": {
+    "message": "API key cleared"
+  },
+  "settingsEnterApiKeyFirst": {
+    "message": "Enter an API key first"
+  },
+  "settingsConnectionOk": {
+    "message": "Connected · $P1$ ms",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsModelNeedPermission": {
+    "message": "Permission needed"
+  },
+  "settingsPermissionNeeded": {
+    "message": "Model endpoint access is not granted yet. Grant access so popup suggestions and batch organize can run."
+  },
+  "settingsGrantPermissionBtn": {
+    "message": "Grant access"
+  },
+  "settingsPermissionGranted": {
+    "message": "Model endpoint access granted"
+  },
+  "settingsModelLabel": {
+    "message": "Model"
+  },
+  "settingsModelHint": {
+    "message": "Thinking mode is used during batch organize"
+  },
+  "settingsModelFlashLabel": {
+    "message": "deepseek-flash (V4.1 Flash · Recommended)"
+  },
+  "settingsModelProLabel": {
+    "message": "deepseek-v4-pro (V4 Pro)"
+  },
+  "settingsAppearanceSection": {
+    "message": "Appearance"
+  },
+  "settingsThemeLabel": {
+    "message": "Theme"
+  },
+  "settingsThemeHint": {
+    "message": "Applies to popup and settings"
+  },
+  "themeAuto": {
+    "message": "System"
+  },
+  "themeLight": {
+    "message": "Light"
+  },
+  "themeDark": {
+    "message": "Dark"
+  },
+  "themeSetAutoToast": {
+    "message": "Theme set to system"
+  },
+  "themeSetToast": {
+    "message": "Switched to $P1$ theme",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsAboutSection": {
+    "message": "About & privacy"
+  },
+  "settingsCacheSummary": {
+    "message": "$P1$ cached URLs ($P2$ with webpage summaries)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "settingsCacheEmpty": {
+    "message": "No cached webpage summaries yet"
+  },
+  "settingsCacheHint": {
+    "message": "Stores distilled 1-sentence webpage summaries locally (discarding bulky raw HTML) for faster, more accurate Smart Organize runs. Edit, remove one, or clear anytime."
+  },
+  "settingsCacheClearBtn": {
+    "message": "Clear cache"
+  },
+  "settingsCacheClearConfirm": {
+    "message": "Confirm clear"
+  },
+  "settingsCacheCleared": {
+    "message": "Local webpage cache cleared"
+  },
+  "settingsCacheSearchPlaceholder": {
+    "message": "Filter by URL, title, or summary…"
+  },
+  "settingsCacheRefreshAria": {
+    "message": "Refresh"
+  },
+  "settingsCacheFilterAll": {
+    "message": "All"
+  },
+  "settingsCacheFilterRich": {
+    "message": "With summary"
+  },
+  "settingsCacheFilterTab": {
+    "message": "Live tab"
+  },
+  "settingsCacheFilterFailed": {
+    "message": "Unavailable"
+  },
+  "settingsCacheNoMatch": {
+    "message": "No matching cached entries"
+  },
+  "settingsCacheSourceTab": {
+    "message": "Live tab"
+  },
+  "settingsCacheSourceFailed": {
+    "message": "Unavailable"
+  },
+  "settingsCacheDeleteItemAria": {
+    "message": "Delete cache for $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsCacheEditAria": {
+    "message": "Edit summary"
+  },
+  "settingsCacheEditPlaceholder": {
+    "message": "Describe page type, core features, main sections, and real purpose…"
+  },
+  "settingsCacheSaveBtn": {
+    "message": "Save"
+  },
+  "settingsCacheSummarySaved": {
+    "message": "Summary saved"
+  },
+  "settingsCacheAddSummaryHint": {
+    "message": "No page content captured yet · click to add a note"
+  },
+  "settingsPrivacyLabel": {
+    "message": "Privacy"
+  },
+  "settingsPrivacyText": {
+    "message": "Bookmarks and cached page summaries stay on your device and browsing history is never read. External requests are made only after you grant permission—to the model endpoint, or cookie-free read-only fetches to read public bookmark titles and descriptions."
+  },
+  "settingsVersionLabel": {
+    "message": "Version"
+  },
+  "errMissingApiKey": {
+    "message": "API key is not configured"
+  },
+  "errPermissionDenied": {
+    "message": "Model endpoint permission was not granted. Allow access in Settings and try again."
+  },
+  "errPermissionShort": {
+    "message": "Model endpoint permission not granted"
+  },
+  "errInvalidApiKey": {
+    "message": "API key is invalid or expired"
+  },
+  "errInsufficientBalance": {
+    "message": "Model account balance is insufficient"
+  },
+  "errRateLimited": {
+    "message": "Too many requests. Try again shortly."
+  },
+  "errUnparseableResponse": {
+    "message": "Could not parse model response"
+  },
+  "errRequestTimeout": {
+    "message": "Request timed out. Check your network."
+  },
+  "errNetworkFailed": {
+    "message": "Network request failed"
+  },
+  "errConnectionFailed": {
+    "message": "Connection failed"
+  },
+  "scopeAllLabel": {
+    "message": "All bookmarks ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "scopeFolderLabel": {
+    "message": "$P1$ ($P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "scopeSelectAria": {
+    "message": "Choose organize scope"
+  },
+  "organizeStartBtn": {
+    "message": "Start smart organize"
+  },
+  "organizeStartLocalBtn": {
+    "message": "Scan duplicates & empty folders"
+  },
+  "organizeTitle": {
+    "message": "Smart organize bookmarks bar"
+  },
+  "organizeDescReady": {
+    "message": "Scan duplicates, empty folders, title cleanup, and move suggestions in one flow. Review everything on one page before applying; a snapshot is saved automatically."
+  },
+  "organizeDescLocalOnly": {
+    "message": "Scan duplicates and empty folders locally without an API key. Add a key in Settings to unlock AI title cleanup, folder diagnosis, and move suggestions."
+  },
+  "organizeStatBookmarks": {
+    "message": "Bookmarks"
+  },
+  "organizeStatFolders": {
+    "message": "Folders"
+  },
+  "organizeStatRootShortcuts": {
+    "message": "Root shortcuts"
+  },
+  "organizeStatRootLocked": {
+    "message": "kept in place"
+  },
+  "organizeLocalKeyHint": {
+    "message": "Add an API key to also clean title noise, diagnose overlapping folders, and suggest recategorization."
+  },
+  "organizeGoSettingsBtn": {
+    "message": "Open settings"
+  },
+  "organizePublicMetaPermHint": {
+    "message": "Optional public webpage summary access is not granted yet (cookie-free read-only fetch of titles and descriptions)."
+  },
+  "organizePublicMetaPermBtn": {
+    "message": "Grant access"
+  },
+  "organizeContextUsedNote": {
+    "message": "Using $P1$ cached webpage summaries",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeRuleSafe": {
+    "message": "Pre-checked safe cleanups: duplicates, empty folders, and title noise removal (keeps full site purpose without over-shortening), plus automatic folder-first & category ordering."
+  },
+  "organizeRuleRespect": {
+    "message": "Respects your taxonomy: folder edits and moves appear only when messy or ambiguous, and stay unchecked by default."
+  },
+  "organizeRuleRoot": {
+    "message": "Root shortcut guard: bookmarks directly on the bookmarks bar are never auto-moved into folders."
+  },
+  "organizeStageScanLocal": {
+    "message": "Scanning duplicates and empty folders…"
+  },
+  "organizeStageFetchMeta": {
+    "message": "Fetching page summaries ($P1$ / $P2$)…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "organizeStageRefreshIcons": {
+    "message": "Refreshing missing site icons ($P1$ / $P2$)…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "organizeStageAudit": {
+    "message": "Analyzing folder structure…"
+  },
+  "organizeStepLocalAndFolders": {
+    "message": "Duplicates & folder check"
+  },
+  "organizeStepBookmarks": {
+    "message": "Analyzing titles & folders"
+  },
+  "organizeStageActionBoth": {
+    "message": "titles and folders"
+  },
+  "organizeStageActionRename": {
+    "message": "titles"
+  },
+  "organizeStageActionCategory": {
+    "message": "folders"
+  },
+  "organizeStageProgress": {
+    "message": "Analyzing $P1$ ($P2$ / $P3$)…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "organizeAnalysisFailed": {
+    "message": "Analysis failed"
+  },
+  "organizeApplyPartialFailed": {
+    "message": "Some changes could not be applied. You can restore from Snapshots."
+  },
+  "organizeSummaryPrefix": {
+    "message": "Applied: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeSummarySep": {
+    "message": ", "
+  },
+  "organizeSummaryDone": {
+    "message": "Organization complete"
+  },
+  "organizeSummaryDup": {
+    "message": "removed $P1$ duplicates",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeSummaryAudit": {
+    "message": "updated $P1$ folders",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeSummaryBookmarks": {
+    "message": "updated $P1$ bookmarks",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeSummaryReordered": {
+    "message": "ordered $P1$ folders",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeStopBtn": {
+    "message": "Stop"
+  },
+  "organizeUnselectAll": {
+    "message": "Deselect all"
+  },
+  "organizeSelectGroupAll": {
+    "message": "Select group"
+  },
+  "organizeRestartBtn": {
+    "message": "Re-analyze"
+  },
+  "organizeAuditSummaryLabel": {
+    "message": "Folder notes"
+  },
+  "organizeAnchorDups": {
+    "message": "Duplicates"
+  },
+  "organizeAnchorEmpties": {
+    "message": "Empty folders"
+  },
+  "organizeAnchorTitles": {
+    "message": "Title cleanup"
+  },
+  "organizeAnchorStructures": {
+    "message": "Folder suggestions"
+  },
+  "organizeAnchorMoves": {
+    "message": "Move suggestions"
+  },
+  "organizeConfirmFoldersTitle": {
+    "message": "Confirm folder suggestions first"
+  },
+  "organizeConfirmFoldersHint": {
+    "message": "Found $P1$ overlapping or unclear folders (unchecked by default). Pick any you want to adopt before bookmark categorization runs:",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeConfirmFoldersNote": {
+    "message": "No bookmarks are modified yet. All selected changes apply together at the final review with an automatic snapshot."
+  },
+  "organizeKeepFoldersContinue": {
+    "message": "Keep current folders & continue"
+  },
+  "organizeConfirmFoldersContinue": {
+    "message": "Confirm folders & analyze bookmarks →"
+  },
+  "organizeAllCleanTitle": {
+    "message": "Your bookmarks bar looks clean"
+  },
+  "organizeAllCleanHint": {
+    "message": "No duplicates, empty folders, or changes needed."
+  },
+  "organizeGroupSafeTitle": {
+    "message": "Recommended cleanups"
+  },
+  "organizeGroupSafeDesc": {
+    "message": "Duplicates, empty folders, and title clutter · pre-checked"
+  },
+  "organizeGroupOptionalTitle": {
+    "message": "Optional suggestions"
+  },
+  "organizeGroupOptionalDesc": {
+    "message": "Only for messy or ambiguous items · unchecked by default"
+  },
+  "organizeFooterPrefix": {
+    "message": "Will apply: "
+  },
+  "organizeFooterSep": {
+    "message": " · "
+  },
+  "organizeFooterOrderAndSnapshotNote": {
+    "message": "(also puts folders first & sorts by category; snapshot saved)"
+  },
+  "organizeFooterOrderOnlyNote": {
+    "message": "No item edits selected; you can still put folders first and sort by category (snapshot saved)"
+  },
+  "organizeApplyOrderOnlyBtn": {
+    "message": "Sort order only"
+  },
+  "organizeFooterDup": {
+    "message": "$P1$ duplicates",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeFooterEmpty": {
+    "message": "$P1$ empty folders",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeFooterTitle": {
+    "message": "$P1$ titles",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeFooterStructure": {
+    "message": "$P1$ folders",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeFooterMove": {
+    "message": "$P1$ moves",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "folderEditNameAria": {
+    "message": "Edit new folder name"
+  },
+  "organizeApplying": {
+    "message": "Applying…"
+  },
+  "organizeApplyBtn": {
+    "message": "Apply changes ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarkSelectAria": {
+    "message": "Select $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarkTargetFolderAria": {
+    "message": "Target folder"
+  },
+  "bookmarkRevertTitle": {
+    "message": "Revert row"
+  },
+  "folderEmptyDefault": {
+    "message": "No folder changes needed."
+  },
+  "folderBadgeMove": {
+    "message": "Nest"
+  },
+  "folderBadgeMerge": {
+    "message": "Merge"
+  },
+  "folderBadgeDeleteEmpty": {
+    "message": "Delete empty"
+  },
+  "folderBadgeRename": {
+    "message": "Rename"
+  },
+  "folderBadgeCreate": {
+    "message": "Create"
+  },
+  "folderMoreAffected": {
+    "message": "$P1$ more bookmarks will move too…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "folderMergeEmptyHint": {
+    "message": "No bookmarks inside; this empty folder will be removed."
+  },
+  "folderPlannedSuffix": {
+    "message": "$P1$ (new)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dupKeepBadge": {
+    "message": "Keep"
+  },
+  "dupDeleteAria": {
+    "message": "Delete duplicate $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dupMakeKeepBtn": {
+    "message": "Keep this"
+  },
+  "dupWillDeleteBadge": {
+    "message": "Delete"
+  },
+  "reasonNoChange": {
+    "message": "No change"
+  },
+  "reasonCategory": {
+    "message": "Recategorize"
+  },
+  "reasonRename": {
+    "message": "Clean title"
+  },
+  "reasonRootShortcut": {
+    "message": "Keep root shortcut"
+  },
+  "reasonStructure": {
+    "message": "Structure optimization"
+  },
+  "reasonEmptyFolder": {
+    "message": "Empty folder"
+  },
+  "reasonFlattenSmallFolder": {
+    "message": "$P1$ has $P2$ links — faster to scan flat",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "reasonUnwrapDeepFolder": {
+    "message": "Flatten redundant wrapper level"
+  },
+  "auditFallbackSummary": {
+    "message": "Found $P1$ folder suggestions",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "snapshotBanner": {
+    "message": "Snapshots save automatically before batch changes or restores (up to 10 kept locally)."
+  },
+  "snapshotSaveNowBtn": {
+    "message": "Save snapshot"
+  },
+  "snapshotSavedToast": {
+    "message": "Snapshot saved"
+  },
+  "snapshotSaveFailed": {
+    "message": "Could not save snapshot"
+  },
+  "snapshotRestoreFailed": {
+    "message": "Could not restore snapshot"
+  },
+  "snapshotEmptyTitle": {
+    "message": "No snapshots yet"
+  },
+  "snapshotEmptyHint": {
+    "message": "A snapshot is created automatically before organizing, or you can save one manually."
+  },
+  "snapshotStats": {
+    "message": "$P1$ folders · $P2$ bookmarks",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "snapshotConfirmRestore": {
+    "message": "Confirm restore"
+  },
+  "snapshotRestoreBtn": {
+    "message": "Restore"
+  },
+  "snapshotDeleteTitle": {
+    "message": "Delete snapshot"
+  },
+  "snapshotReasonManual": {
+    "message": "Manual snapshot"
+  },
+  "snapshotReasonBeforeOrganize": {
+    "message": "Before batch organize"
+  },
+  "snapshotReasonBeforeRestore": {
+    "message": "Before snapshot restore"
+  },
+  "snapshotErrNotExtension": {
+    "message": "Bookmark writes require the browser extension environment"
+  },
+  "snapshotErrNoRoot": {
+    "message": "Target bookmark folder not found"
+  },
+  "timeToday": {
+    "message": "Today $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  }
+}

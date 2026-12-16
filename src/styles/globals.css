@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Segoe UI", "Microsoft YaHei UI", sans-serif;
+  --mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --popover: #ffffff;
+  --subtle: #f2f3f6;
+  --ico-bg: transparent;
+  --ico-bg-light: rgba(255, 255, 255, 0.94);
+
+  --ink: #181a1f;
+  --ink2: #555b66;
+  --ink3: #878e9b;
+
+  --line: rgba(15, 23, 42, 0.085);
+  --line2: rgba(15, 23, 42, 0.14);
+  --line3: rgba(15, 23, 42, 0.24);
+  --hover: rgba(15, 23, 42, 0.05);
+  --active-nav: rgba(15, 23, 42, 0.075);
+
+  --accent: #e05a2b;
+  --accent-hover: #c94c20;
+  --accent-soft: rgba(224, 90, 43, 0.085);
+  --accent-line: rgba(224, 90, 43, 0.36);
+
+  --amber: #b45309;
+  --amber-soft: rgba(217, 119, 6, 0.11);
+  --amber-line: rgba(217, 119, 6, 0.3);
+
+  --emerald: #15803d;
+  --emerald-soft: rgba(22, 163, 74, 0.11);
+  --emerald-line: rgba(22, 163, 74, 0.28);
+
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+  --danger-soft: rgba(220, 38, 38, 0.09);
+  --danger-line: rgba(220, 38, 38, 0.3);
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 0 0 1px rgba(15, 23, 42, 0.02);
+  --shadow-popover: 0 12px 28px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(15, 23, 42, 0.06);
+  --shadow-accent: 0 1px 2px rgba(224, 90, 43, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  --shadow-danger: 0 1px 2px rgba(220, 38, 38, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #151619;
+  --surface: #1d1e22;
+  --popover: #24252b;
+  --subtle: #25262c;
+  --ico-bg: transparent;
+  --ico-bg-light: rgba(245, 245, 247, 0.92);
+
+  --ink: #f1f2f5;
+  --ink2: #a4a7b2;
+  --ink3: #757885;
+
+  --line: rgba(255, 255, 255, 0.085);
+  --line2: rgba(255, 255, 255, 0.15);
+  --line3: rgba(255, 255, 255, 0.26);
+  --hover: rgba(255, 255, 255, 0.065);
+  --active-nav: rgba(255, 255, 255, 0.095);
+
+  --accent: #f06e41;
+  --accent-hover: #e05a2b;
+  --accent-soft: rgba(240, 110, 65, 0.15);
+  --accent-line: rgba(240, 110, 65, 0.42);
+
+  --amber: #fbbf24;
+  --amber-soft: rgba(251, 191, 36, 0.14);
+  --amber-line: rgba(251, 191, 36, 0.34);
+
+  --emerald: #4ade80;
+  --emerald-soft: rgba(74, 222, 128, 0.14);
+  --emerald-line: rgba(74, 222, 128, 0.32);
+
+  --danger: #f87171;
+  --danger-hover: #ef4444;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --danger-line: rgba(248, 113, 113, 0.34);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-popover: 0 14px 32px rgba(0, 0, 0, 0.58), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --shadow-accent: 0 1px 3px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --shadow-danger: 0 1px 3px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+
+  color-scheme: dark;
+}
+
+@theme {
+  /* Expose a disciplined semantic radius and color palette. */
+  --radius-*: initial;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #000000;
+}
+
+@theme inline {
+  --font-sans: var(--font);
+  --font-mono: var(--mono);
+
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-popover: var(--popover);
+  --color-subtle: var(--subtle);
+  --color-ico-bg: var(--ico-bg);
+  --color-ico-bg-light: var(--ico-bg-light);
+  --color-ink: var(--ink);
+  --color-ink2: var(--ink2);
+  --color-ink3: var(--ink3);
+  --color-line: var(--line);
+  --color-line2: var(--line2);
+  --color-line3: var(--line3);
+  --color-hover: var(--hover);
+  --color-active-nav: var(--active-nav);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-amber-line: var(--amber-line);
+  --color-emerald: var(--emerald);
+  --color-emerald-soft: var(--emerald-soft);
+  --color-emerald-line: var(--emerald-line);
+  --color-danger: var(--danger);
+  --color-danger-hover: var(--danger-hover);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-line: var(--danger-line);
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    border-color: var(--line);
+  }
+
+  :root.theme-switching,
+  :root.theme-switching *,
+  :root.theme-switching *::before,
+  :root.theme-switching *::after {
+    transition: none !important;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scrollbar-color: var(--line3) transparent;
+  }
+}

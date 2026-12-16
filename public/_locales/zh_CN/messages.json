@@ -1,0 +1,903 @@
+{
+  "extName": {
+    "message": "Bibo · 书签整理助手"
+  },
+  "extDescription": {
+    "message": "接入外部模型收藏与整理浏览器书签，支持去重、批量改名归类和文件夹结构调整。"
+  },
+  "actionTitle": {
+    "message": "Bibo · 收藏当前页"
+  },
+  "optionsTitle": {
+    "message": "Bibo · 书签整理与设置"
+  },
+  "rootFolderLabel": {
+    "message": "书签栏根目录"
+  },
+  "bookmarksBarFallback": {
+    "message": "书签栏"
+  },
+  "untitled": {
+    "message": "未命名"
+  },
+  "untitledFolder": {
+    "message": "未命名文件夹"
+  },
+  "loading": {
+    "message": "读取中…"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "retry": {
+    "message": "重试"
+  },
+  "popupSavedBadge": {
+    "message": "已收藏"
+  },
+  "popupOpenSettings": {
+    "message": "设置与整理"
+  },
+  "popupUnsupportedTitle": {
+    "message": "当前页面不支持收藏"
+  },
+  "popupUnsupportedSubtitle": {
+    "message": "仅支持收藏 http / https 网页，可在独立标签页中智能整理书签。"
+  },
+  "popupBatchOrganize": {
+    "message": "批量整理"
+  },
+  "popupReadFailedTitle": {
+    "message": "无法读取书签"
+  },
+  "popupReadFailedSubtitle": {
+    "message": "请确认已授予书签权限。"
+  },
+  "popupNoRootTitle": {
+    "message": "未找到书签文件夹"
+  },
+  "popupNoRootSubtitle": {
+    "message": "请检查浏览器书签栏状态。"
+  },
+  "popupTrimHashLabel": {
+    "message": "去掉锚点 $P1$（从开头打开）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupUpdatedTitle": {
+    "message": "已更新书签"
+  },
+  "popupAddedTitle": {
+    "message": "已保存书签"
+  },
+  "popupFolderSubtitle": {
+    "message": "文件夹：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupSaveFailedTitle": {
+    "message": "保存失败"
+  },
+  "popupSaveFailedSubtitle": {
+    "message": "请检查浏览器书签权限后重试。"
+  },
+  "popupRemovedTitle": {
+    "message": "已移除书签"
+  },
+  "popupRemoveFailedTitle": {
+    "message": "移除失败"
+  },
+  "popupRemoveFailedSubtitle": {
+    "message": "该书签可能已被删除。"
+  },
+  "popupBookmarkNameLabel": {
+    "message": "书签名称"
+  },
+  "popupBookmarkNamePlaceholder": {
+    "message": "输入书签名称"
+  },
+  "popupFolderSectionLabel": {
+    "message": "归入文件夹"
+  },
+  "popupMoreFolders": {
+    "message": "其他文件夹"
+  },
+  "popupSelectOtherFolder": {
+    "message": "选择其他文件夹"
+  },
+  "popupRemoveButton": {
+    "message": "移除"
+  },
+  "popupUpdateButton": {
+    "message": "更新"
+  },
+  "popupSaveButton": {
+    "message": "确认收藏"
+  },
+  "popupAiLoading": {
+    "message": "推荐中…"
+  },
+  "popupAiSwitchLabel": {
+    "message": "切换标题来源"
+  },
+  "popupAiRecommended": {
+    "message": "推荐"
+  },
+  "popupAiOriginal": {
+    "message": "原标题"
+  },
+  "popupAiDone": {
+    "message": "已推荐"
+  },
+  "popupAiUnavailable": {
+    "message": "推荐不可用"
+  },
+  "popupAiOptimize": {
+    "message": "优化标题"
+  },
+  "popupAiRequestFailed": {
+    "message": "推荐请求失败"
+  },
+  "popupConfigureAi": {
+    "message": "配置 AI"
+  },
+  "navAriaLabel": {
+    "message": "设置与整理导航"
+  },
+  "navSettings": {
+    "message": "通用设置"
+  },
+  "navOrganize": {
+    "message": "批量整理"
+  },
+  "navCache": {
+    "message": "网页摘要"
+  },
+  "navSnapshots": {
+    "message": "备份快照"
+  },
+  "settingsResetConfirmText": {
+    "message": "清空 API Key 并恢复默认？"
+  },
+  "settingsResetConfirmBtn": {
+    "message": "确认恢复"
+  },
+  "settingsResetBtn": {
+    "message": "恢复默认设置"
+  },
+  "settingsResetDone": {
+    "message": "已恢复默认设置"
+  },
+  "settingsAutoSaved": {
+    "message": "设置自动保存"
+  },
+  "snapshotRestoredToast": {
+    "message": "已恢复所选快照"
+  },
+  "settingsModelSection": {
+    "message": "模型服务"
+  },
+  "settingsModelEnabled": {
+    "message": "已启用"
+  },
+  "settingsModelNotConfigured": {
+    "message": "未配置"
+  },
+  "settingsApiKeyLabel": {
+    "message": "API Key"
+  },
+  "settingsApiKeyHint": {
+    "message": "仅存本机，清空即停用"
+  },
+  "settingsApiKeyPlaceholder": {
+    "message": "DeepSeek API Key（sk-...）"
+  },
+  "settingsHideApiKey": {
+    "message": "隐藏 API Key"
+  },
+  "settingsShowApiKey": {
+    "message": "显示 API Key"
+  },
+  "settingsTestConnection": {
+    "message": "测试连接"
+  },
+  "settingsApiKeySaved": {
+    "message": "API Key 已保存"
+  },
+  "settingsApiKeyCleared": {
+    "message": "已清空 API Key"
+  },
+  "settingsEnterApiKeyFirst": {
+    "message": "请先输入 API Key"
+  },
+  "settingsConnectionOk": {
+    "message": "连接成功 · $P1$ ms",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsModelNeedPermission": {
+    "message": "待授权"
+  },
+  "settingsPermissionNeeded": {
+    "message": "尚未授予模型接口访问权限，授权后弹窗自动建议与批量整理才能生效。"
+  },
+  "settingsGrantPermissionBtn": {
+    "message": "授予权限"
+  },
+  "settingsPermissionGranted": {
+    "message": "已授予模型接口访问权限"
+  },
+  "settingsModelLabel": {
+    "message": "对话模型"
+  },
+  "settingsModelHint": {
+    "message": "批量整理时启用思考模式"
+  },
+  "settingsModelFlashLabel": {
+    "message": "deepseek-flash（V4.1 Flash · 推荐）"
+  },
+  "settingsModelProLabel": {
+    "message": "deepseek-v4-pro（V4 Pro）"
+  },
+  "settingsAppearanceSection": {
+    "message": "外观"
+  },
+  "settingsThemeLabel": {
+    "message": "界面主题"
+  },
+  "settingsThemeHint": {
+    "message": "弹窗与设置同步生效"
+  },
+  "themeAuto": {
+    "message": "跟随系统"
+  },
+  "themeLight": {
+    "message": "浅色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "themeSetAutoToast": {
+    "message": "主题已设为跟随系统"
+  },
+  "themeSetToast": {
+    "message": "已切换为$P1$主题",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsAboutSection": {
+    "message": "关于与隐私"
+  },
+  "settingsCacheSummary": {
+    "message": "已缓存 $P1$ 个网址（含 $P2$ 条有效网页摘要）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "settingsCacheEmpty": {
+    "message": "暂无本地网页摘要缓存"
+  },
+  "settingsCacheHint": {
+    "message": "整理或收藏后自动总结并仅保留精炼的网页用途摘要（丢弃冗长原文），下次整理直接喂给 AI；支持手动微调、单条删除或清空"
+  },
+  "settingsCacheClearBtn": {
+    "message": "清空缓存"
+  },
+  "settingsCacheClearConfirm": {
+    "message": "确认清空"
+  },
+  "settingsCacheCleared": {
+    "message": "已清空本地网页摘要缓存"
+  },
+  "settingsCacheSearchPlaceholder": {
+    "message": "按网址、标题或摘要关键词筛选…"
+  },
+  "settingsCacheRefreshAria": {
+    "message": "刷新"
+  },
+  "settingsCacheFilterAll": {
+    "message": "全部"
+  },
+  "settingsCacheFilterRich": {
+    "message": "有摘要"
+  },
+  "settingsCacheFilterTab": {
+    "message": "活页采集"
+  },
+  "settingsCacheFilterFailed": {
+    "message": "暂不可抓取"
+  },
+  "settingsCacheNoMatch": {
+    "message": "没有匹配的缓存记录"
+  },
+  "settingsCacheSourceTab": {
+    "message": "活页采集"
+  },
+  "settingsCacheSourceFailed": {
+    "message": "暂不可抓取"
+  },
+  "settingsCacheDeleteItemAria": {
+    "message": "删除 $P1$ 的缓存",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsCacheEditAria": {
+    "message": "编辑摘要"
+  },
+  "settingsCacheEditPlaceholder": {
+    "message": "描述这个网站/页面的类型、核心功能、主要板块与真实用途…"
+  },
+  "settingsCacheSaveBtn": {
+    "message": "保存"
+  },
+  "settingsCacheSummarySaved": {
+    "message": "摘要已保存"
+  },
+  "settingsCacheAddSummaryHint": {
+    "message": "暂未获取到网页内容 · 点击手动补充说明"
+  },
+  "settingsPrivacyLabel": {
+    "message": "隐私保护"
+  },
+  "settingsPrivacyText": {
+    "message": "书签数据与网页简介缓存仅保存在本地，不读取浏览历史；仅在你授权后向模型接口发送分析请求，或在批量整理时以无 Cookie 只读方式补齐公开网页的标题与简介。"
+  },
+  "settingsVersionLabel": {
+    "message": "当前版本"
+  },
+  "errMissingApiKey": {
+    "message": "未填写 API Key"
+  },
+  "errPermissionDenied": {
+    "message": "未授予模型接口访问权限，请在设置中允许后重试"
+  },
+  "errPermissionShort": {
+    "message": "未授予模型接口访问权限"
+  },
+  "errInvalidApiKey": {
+    "message": "API Key 无效或已失效"
+  },
+  "errInsufficientBalance": {
+    "message": "模型账户余额不足"
+  },
+  "errRateLimited": {
+    "message": "请求过于频繁，请稍后重试"
+  },
+  "errUnparseableResponse": {
+    "message": "模型返回格式无法解析"
+  },
+  "errRequestTimeout": {
+    "message": "请求超时，请检查网络"
+  },
+  "errNetworkFailed": {
+    "message": "网络请求失败"
+  },
+  "errConnectionFailed": {
+    "message": "连接失败"
+  },
+  "scopeAllLabel": {
+    "message": "全部书签（$P1$ 条）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "scopeFolderLabel": {
+    "message": "$P1$（$P2$ 条）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "scopeSelectAria": {
+    "message": "选择整理范围"
+  },
+  "organizeStartBtn": {
+    "message": "开始智能整理"
+  },
+  "organizeStartLocalBtn": {
+    "message": "扫描重复与空目录"
+  },
+  "organizeTitle": {
+    "message": "智能整理书签栏"
+  },
+  "organizeDescReady": {
+    "message": "一键完成重复检测、空目录识别、标题清洗与归类建议；所有改动在一页内审阅确认，应用前自动保存本地快照。"
+  },
+  "organizeDescLocalOnly": {
+    "message": "未配置 API Key 时仍可本地扫描重复书签与空文件夹；配置后解锁 AI 标题清洗、目录诊断与归类建议。"
+  },
+  "organizeStatBookmarks": {
+    "message": "书签总数"
+  },
+  "organizeStatFolders": {
+    "message": "文件夹"
+  },
+  "organizeStatRootShortcuts": {
+    "message": "根目录快捷书签"
+  },
+  "organizeStatRootLocked": {
+    "message": "位置锁定"
+  },
+  "organizeLocalKeyHint": {
+    "message": "配置 API Key 后可同时清理标题噪音、诊断目录重叠与提供归类建议。"
+  },
+  "organizeGoSettingsBtn": {
+    "message": "前往设置"
+  },
+  "organizePublicMetaPermHint": {
+    "message": "尚未授予公开网页简介读取权限（仅无 Cookie 只读抓取标题与简介，避免仅凭名称误判）。"
+  },
+  "organizePublicMetaPermBtn": {
+    "message": "授予读取权限"
+  },
+  "organizeContextUsedNote": {
+    "message": "已结合 $P1$ 条本地网页简介缓存分析",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeRuleSafe": {
+    "message": "安全清理默认勾选：重复书签、空文件夹与标题噪音清理（完整保留网站用途，不刻意缩短名称），应用时自动将文件夹置顶并按类别排序。"
+  },
+  "organizeRuleRespect": {
+    "message": "尊重现有分类：目录调整与跨目录归类仅在明显混乱或有歧义时给出，且默认不勾选。"
+  },
+  "organizeRuleRoot": {
+    "message": "根目录快捷保护：书签栏根目录书签只清理标题和去重，绝不自动移进文件夹。"
+  },
+  "organizeStageScanLocal": {
+    "message": "正在扫描重复书签与空文件夹…"
+  },
+  "organizeStageFetchMeta": {
+    "message": "正在补齐网页简介 $P1$ / $P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "organizeStageRefreshIcons": {
+    "message": "正在补齐缺失的网站图标 $P1$ / $P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "organizeStageAudit": {
+    "message": "正在分析文件夹结构…"
+  },
+  "organizeStepLocalAndFolders": {
+    "message": "重复、空目录与目录诊断"
+  },
+  "organizeStepBookmarks": {
+    "message": "深度分析书签标题与归类"
+  },
+  "organizeStageActionBoth": {
+    "message": "命名与归类"
+  },
+  "organizeStageActionRename": {
+    "message": "名称"
+  },
+  "organizeStageActionCategory": {
+    "message": "归类"
+  },
+  "organizeStageProgress": {
+    "message": "正在分析$P1$ $P2$ / $P3$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "organizeAnalysisFailed": {
+    "message": "分析过程出错"
+  },
+  "organizeApplyPartialFailed": {
+    "message": "部分写入失败，可在「备份快照」中还原"
+  },
+  "organizeSummaryPrefix": {
+    "message": "已$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeSummarySep": {
+    "message": "，"
+  },
+  "organizeSummaryDone": {
+    "message": "已完成整理"
+  },
+  "organizeSummaryDup": {
+    "message": "清理 $P1$ 条重复",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeSummaryAudit": {
+    "message": "调整 $P1$ 个文件夹",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeSummaryBookmarks": {
+    "message": "更新 $P1$ 条书签",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeSummaryReordered": {
+    "message": "排序 $P1$ 个目录",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeStopBtn": {
+    "message": "停止分析"
+  },
+  "organizeUnselectAll": {
+    "message": "取消全选"
+  },
+  "organizeSelectGroupAll": {
+    "message": "全选本组"
+  },
+  "organizeRestartBtn": {
+    "message": "重新分析"
+  },
+  "organizeAuditSummaryLabel": {
+    "message": "目录诊断"
+  },
+  "organizeAnchorDups": {
+    "message": "重复书签"
+  },
+  "organizeAnchorEmpties": {
+    "message": "空文件夹"
+  },
+  "organizeAnchorTitles": {
+    "message": "标题清理"
+  },
+  "organizeAnchorStructures": {
+    "message": "目录建议"
+  },
+  "organizeAnchorMoves": {
+    "message": "归类建议"
+  },
+  "organizeConfirmFoldersTitle": {
+    "message": "先确认目录结构建议"
+  },
+  "organizeConfirmFoldersHint": {
+    "message": "发现 $P1$ 处目录重叠或命名模糊（默认未选）。先勾选你认可的调整，后续书签归类会直接基于你的选择进行：",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeConfirmFoldersNote": {
+    "message": "提示：此时尚未修改任何真实书签，将在最终审阅页点击「应用」后统一执行（并自动备份快照）。"
+  },
+  "organizeKeepFoldersContinue": {
+    "message": "保持原目录并继续"
+  },
+  "organizeConfirmFoldersContinue": {
+    "message": "确认目录，继续整理书签 →"
+  },
+  "organizeAllCleanTitle": {
+    "message": "书签栏已经非常整洁"
+  },
+  "organizeAllCleanHint": {
+    "message": "未发现重复书签、空文件夹或需要优化的内容。"
+  },
+  "organizeGroupSafeTitle": {
+    "message": "建议清理"
+  },
+  "organizeGroupSafeDesc": {
+    "message": "客观重复、空文件夹与脏标题 · 已默认勾选"
+  },
+  "organizeGroupOptionalTitle": {
+    "message": "可选优化建议"
+  },
+  "organizeGroupOptionalDesc": {
+    "message": "仅针对混乱或有歧义的分类 · 默认未选，按需勾选"
+  },
+  "organizeFooterPrefix": {
+    "message": "将执行："
+  },
+  "organizeFooterSep": {
+    "message": " · "
+  },
+  "organizeFooterOrderAndSnapshotNote": {
+    "message": "（同步整理文件夹与书签顺序，应用前自动保存快照）"
+  },
+  "organizeFooterOrderOnlyNote": {
+    "message": "未勾选文本/目录改动；可直接整理文件夹置顶与书签顺序（应用前自动保存快照）"
+  },
+  "organizeApplyOrderOnlyBtn": {
+    "message": "仅整理顺序"
+  },
+  "organizeFooterDup": {
+    "message": "删 $P1$ 重复",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeFooterEmpty": {
+    "message": "删 $P1$ 空目录",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeFooterTitle": {
+    "message": "改 $P1$ 标题",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeFooterStructure": {
+    "message": "调 $P1$ 目录",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "organizeFooterMove": {
+    "message": "挪 $P1$ 归类",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "folderEditNameAria": {
+    "message": "编辑新文件夹名称"
+  },
+  "organizeApplying": {
+    "message": "应用中…"
+  },
+  "organizeApplyBtn": {
+    "message": "应用修改（$P1$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarkSelectAria": {
+    "message": "选择 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarkTargetFolderAria": {
+    "message": "目标文件夹"
+  },
+  "bookmarkRevertTitle": {
+    "message": "还原该条"
+  },
+  "folderEmptyDefault": {
+    "message": "没有需要调整的文件夹。"
+  },
+  "folderBadgeMove": {
+    "message": "归入上级"
+  },
+  "folderBadgeMerge": {
+    "message": "合并"
+  },
+  "folderBadgeDeleteEmpty": {
+    "message": "删空文件夹"
+  },
+  "folderBadgeRename": {
+    "message": "改名"
+  },
+  "folderBadgeCreate": {
+    "message": "新建拆分"
+  },
+  "folderMoreAffected": {
+    "message": "其余 $P1$ 条书签将一并移入…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "folderMergeEmptyHint": {
+    "message": "该文件夹下暂无书签，将直接移除空文件夹"
+  },
+  "folderPlannedSuffix": {
+    "message": "$P1$（拟新建）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dupKeepBadge": {
+    "message": "保留"
+  },
+  "dupDeleteAria": {
+    "message": "删除重复项 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dupMakeKeepBtn": {
+    "message": "改为保留"
+  },
+  "dupWillDeleteBadge": {
+    "message": "将删除"
+  },
+  "reasonNoChange": {
+    "message": "无需调整"
+  },
+  "reasonCategory": {
+    "message": "建议归类"
+  },
+  "reasonRename": {
+    "message": "名称调整"
+  },
+  "reasonRootShortcut": {
+    "message": "快捷方式保留在根目录"
+  },
+  "reasonStructure": {
+    "message": "结构优化"
+  },
+  "reasonEmptyFolder": {
+    "message": "空文件夹"
+  },
+  "reasonFlattenSmallFolder": {
+    "message": "「$P1$」共 $P2$ 条，扁平为一层更快扫视",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "reasonUnwrapDeepFolder": {
+    "message": "拍平多余中间层级"
+  },
+  "auditFallbackSummary": {
+    "message": "发现 $P1$ 项可调整建议",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "snapshotBanner": {
+    "message": "批量整理或恢复前自动保存快照，本地最多保留 10 份"
+  },
+  "snapshotSaveNowBtn": {
+    "message": "保存当前快照"
+  },
+  "snapshotSavedToast": {
+    "message": "已保存当前快照"
+  },
+  "snapshotSaveFailed": {
+    "message": "保存快照失败"
+  },
+  "snapshotRestoreFailed": {
+    "message": "恢复快照失败"
+  },
+  "snapshotEmptyTitle": {
+    "message": "暂无快照"
+  },
+  "snapshotEmptyHint": {
+    "message": "批量整理前会自动保存快照，也可点击「保存当前快照」手动保存。"
+  },
+  "snapshotStats": {
+    "message": "$P1$ 个文件夹 · $P2$ 条书签",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "snapshotConfirmRestore": {
+    "message": "确认恢复"
+  },
+  "snapshotRestoreBtn": {
+    "message": "恢复"
+  },
+  "snapshotDeleteTitle": {
+    "message": "删除该快照"
+  },
+  "snapshotReasonManual": {
+    "message": "手动保存"
+  },
+  "snapshotReasonBeforeOrganize": {
+    "message": "批量整理前"
+  },
+  "snapshotReasonBeforeRestore": {
+    "message": "恢复快照前"
+  },
+  "snapshotErrNotExtension": {
+    "message": "当前非扩展环境，无法写入书签"
+  },
+  "snapshotErrNoRoot": {
+    "message": "未找到目标文件夹"
+  },
+  "timeToday": {
+    "message": "今天 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  }
+}

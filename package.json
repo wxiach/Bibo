@@ -1,0 +1,37 @@
+{
+  "name": "bibo",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "preinstall": "node -e \"if(!/pnpm/.test(process.env.npm_execpath||'')){console.error('Please use pnpm instead of npm or yarn.');process.exit(1)}\"",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.lib.json --noEmit",
+    "lint": "eslint src tests",
+    "test": "node --experimental-strip-types tests/run-tests.ts",
+    "build": "tsc --noEmit && tsc -p tsconfig.lib.json --noEmit && vite build",
+    "check": "pnpm run typecheck && pnpm run lint && pnpm test && pnpm run build"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.0.0-beta.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/chrome": "^0.0.324",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.5.0",
+    "eslint": "^10.16.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^6.3.5"
+  }
+}
